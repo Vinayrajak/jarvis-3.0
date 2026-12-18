@@ -1,0 +1,19 @@
+# Copy to %USERPROFILE%\.config\freefall\config.toml
+# Never store API keys in this file; set them via environment variables (.env.example).
+
+# Local Ollama vision model (recommended compact non-thinking model for 6 GB VRAM: ollama:qwen3-vl:2b-instruct)
+provider = "ollama:qwen3-vl:4b"
+
+# Risk decider: "local" (offline heuristic, zero cost) or a model spec
+decider = "local"
+
+# Local speech-to-text (whisper:small runs locally on CPU via onnx-asr)
+stt = "whisper:small"
+
+# Language hint: "auto" (English + Hindi/Hinglish), "en", or "hi"
+stt_language = "auto"
+
+# Optional overrides:
+# max_turns = 8
+# confirmations = true
+# log_sessions = false

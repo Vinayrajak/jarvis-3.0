@@ -1,0 +1,54 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.scratch/
+.tools/
+
+# Secrets, environment & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+oauth*.json
+token*.json
+
+# Local runtime state, databases, configs & logs
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+runs/
+config.toml
+freefall.toml
+claude_desktop_config.json
+jarvis-hub.json
+control-*.json
+acting.lock
+
+# Generated research outputs, screenshots & local AI models
+*_Research.docx
+models/
+*.onnx
+*.bin
+*.gguf
+
+# Local private audit reports (contain machine-specific paths)
+JARVIS_TECHNICAL_AUDIT.md
+JARVIS_SKYDIVE_GAP_ANALYSIS.md
+
+# OS / Packaging build outputs
+.DS_Store
+Thumbs.db
+clients/windows/packaging/out/

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "jarvis-3-0": {
+      "command": "C:\\path\\to\\Jarvis3.0\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\path\\to\\Jarvis3.0\\scripts\\jarvis_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
